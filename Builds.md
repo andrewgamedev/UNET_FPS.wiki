@@ -1,41 +1,41 @@
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 ***
-Date Here
+Date Here, Version Here
 
 Description Here
 
 Link Here
 *** 
-4-29-2017 - Version: 0.1.0
+4-29-2017, Version: 0.1.0
 
 Shooting, picking up and switching between primary and secondary weapons looks to be working (needs testing)
 
