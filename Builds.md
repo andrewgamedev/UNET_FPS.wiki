@@ -29,11 +29,11 @@ Description Here
 
 Link Here
 ***
-Date Here, Version Here
+4-29-2017
 
-Description Here
+Players can now use healthpacks and pickup ammo.
 
-Link Here
+http://gamejolt.com/games/unet_fps/252889
 *** 
 4-29-2017, Version: 0.1.0
 
