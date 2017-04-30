@@ -29,7 +29,7 @@ Description Here
 
 Link Here
 ***
-4-29-2017
+4-29-2017, Version: 0.2.0
 
 Players can now use healthpacks and pickup ammo.
 
