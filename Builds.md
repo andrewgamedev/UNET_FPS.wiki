@@ -23,11 +23,11 @@ Description Here
 
 Link Here
 ***
-Date Here, Version Here
+5-16-2017, Version: 0.4.0
 
-Description Here
+Players can die, and be revived. Starting area, and basic map created. Monster spawner added. Simple melee added.
 
-Link Here
+http://gamejolt.com/games/unet_fps/252889
 ***
 4-29-2017, Version: 0.2.0
 
