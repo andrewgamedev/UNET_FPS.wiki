@@ -1,22 +1,4 @@
 ***
-Date Here, Version Here
-
-Description Here
-
-Link Here
-***
-Date Here, Version Here
-
-Description Here
-
-Link Here
-***
-Date Here, Version Here
-
-Description Here
-
-Link Here
-***
 5-16-2017, Version: 0.5.0
 
 The build before creating branch: "Adding Player Classes". Zombies now have heads, and can be head-shotted. When the player is hit they make an ow sound and have an on screen damage indicator show up.
